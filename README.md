@@ -2,6 +2,8 @@
 
 An offline-friendly three-question quiz covering JavaScript, CSS and HTML fundamentals. Built with vanilla HTML, CSS and JavaScript for beginner web development practice.
 
+[Play the live quiz](https://mdgouseraza.github.io/tiny-quiz-or-anything-/)
+
 ## Run locally
 
 Open `index.html` in a browser after downloading the repository. No dependencies, accounts or build step are needed.
